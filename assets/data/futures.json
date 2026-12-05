@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T21:44:08.221629+00:00",
+  "updated": "2026-12-05T03:13:01.505687+00:00",
   "quotes": {
     "corn": {
       "price": 460.0,
@@ -57,44 +57,44 @@
       "decimals": 2
     },
     "urea": {
-      "price": 401.25,
-      "previous_close": 414.5,
-      "change": -13.25,
-      "change_pct": -3.1966224366706877,
-      "market_time": 1796274000,
+      "price": 403.0,
+      "previous_close": 401.25,
+      "change": 1.75,
+      "change_pct": 0.43613707165109034,
+      "market_time": 1796360400,
       "symbol": "UFV=F",
       "label": "Urea (FOB US Gulf)",
       "unit": "$/ton",
       "decimals": 1
     },
     "crude": {
-      "price": 83.03,
+      "price": 83.07,
       "previous_close": 82.4,
-      "change": 0.6299999999999955,
-      "change_pct": 0.764563106796111,
-      "market_time": 1796419980,
+      "change": 0.6699999999999875,
+      "change_pct": 0.8131067961164896,
+      "market_time": 1796421598,
       "symbol": "CL=F",
       "label": "WTI Crude",
       "unit": "$/bbl",
       "decimals": 2
     },
     "diesel": {
-      "price": 3.456,
+      "price": 3.46,
       "previous_close": 3.6458,
-      "change": -0.18979999999999997,
-      "change_pct": -5.205990454769871,
-      "market_time": 1796419996,
+      "change": -0.18579999999999997,
+      "change_pct": -5.096275165944373,
+      "market_time": 1796421595,
       "symbol": "HO=F",
       "label": "Diesel (ULSD)",
       "unit": "$/gal",
       "decimals": 3
     },
     "usdcad": {
-      "price": 1.4231,
+      "price": 1.4234,
       "previous_close": 1.4253,
-      "change": -0.0021999999999999797,
-      "change_pct": -0.15435346944502767,
-      "market_time": 1796420645,
+      "change": -0.0019000000000000128,
+      "change_pct": -0.13330526906616239,
+      "market_time": 1796428800,
       "symbol": "CAD=X",
       "label": "USD/CAD",
       "unit": "CAD",
