@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T07:59:50.741615+00:00",
+  "updated": "2026-12-12T23:48:28.839567+00:00",
   "quotes": {
     "corn": {
       "price": 444.0,
@@ -24,10 +24,10 @@
       "decimals": 2
     },
     "soymeal": {
-      "price": 342.6,
+      "price": 343.2,
       "previous_close": 359.8,
-      "change": -17.19999999999999,
-      "change_pct": -4.7804335742078905,
+      "change": -16.600000000000023,
+      "change_pct": -4.613674263479718,
       "market_time": 1797016799,
       "symbol": "ZM=F",
       "label": "Soybean Meal",
@@ -79,11 +79,11 @@
       "decimals": 2
     },
     "diesel": {
-      "price": 3.2083,
+      "price": 3.2193,
       "previous_close": 3.3659,
-      "change": -0.15759999999999996,
-      "change_pct": -4.682254374758608,
-      "market_time": 1797026397,
+      "change": -0.14659999999999984,
+      "change_pct": -4.355447280073676,
+      "market_time": 1797026395,
       "symbol": "HO=F",
       "label": "Diesel (ULSD)",
       "unit": "$/gal",
@@ -94,7 +94,7 @@
       "previous_close": 1.423,
       "change": 0.01519999999999988,
       "change_pct": 1.0681658468025215,
-      "market_time": 1797052820,
+      "market_time": 1797112843,
       "symbol": "CAD=X",
       "label": "USD/CAD",
       "unit": "CAD",
