@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T21:14:46.140213+00:00",
+  "updated": "2026-12-19T00:45:33.718253+00:00",
   "quotes": {
     "corn": {
       "price": 442.0,
@@ -68,33 +68,33 @@
       "decimals": 1
     },
     "crude": {
-      "price": 80.97,
+      "price": 81.05,
       "previous_close": 77.52,
-      "change": 3.450000000000003,
-      "change_pct": 4.450464396284834,
-      "market_time": 1797627883,
+      "change": 3.530000000000001,
+      "change_pct": 4.553663570691436,
+      "market_time": 1797631193,
       "symbol": "CL=F",
       "label": "WTI Crude",
       "unit": "$/bbl",
       "decimals": 2
     },
     "diesel": {
-      "price": 3.3553,
+      "price": 3.3539,
       "previous_close": 3.1581,
-      "change": 0.19720000000000004,
-      "change_pct": 6.244260789715336,
-      "market_time": 1797627862,
+      "change": 0.19579999999999975,
+      "change_pct": 6.199930337861364,
+      "market_time": 1797631198,
       "symbol": "HO=F",
       "label": "Diesel (ULSD)",
       "unit": "$/gal",
       "decimals": 3
     },
     "usdcad": {
-      "price": 1.4418,
+      "price": 1.4422,
       "previous_close": 1.438,
-      "change": 0.0038000000000000256,
-      "change_pct": 0.2642559109874844,
-      "market_time": 1797628486,
+      "change": 0.0041999999999999815,
+      "change_pct": 0.29207232267037425,
+      "market_time": 1797640761,
       "symbol": "CAD=X",
       "label": "USD/CAD",
       "unit": "CAD",
