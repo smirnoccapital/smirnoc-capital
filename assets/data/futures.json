@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-19T00:45:33.718253+00:00",
+  "updated": "2026-12-19T05:49:58.703434+00:00",
   "quotes": {
     "corn": {
-      "price": 442.0,
+      "price": 441.25,
       "previous_close": 425.25,
-      "change": 16.75,
-      "change_pct": 3.93885949441505,
+      "change": 16.0,
+      "change_pct": 3.76249265138154,
       "market_time": 1797621598,
       "symbol": "ZC=F",
       "label": "Corn",
@@ -13,10 +13,10 @@
       "decimals": 2
     },
     "soybeans": {
-      "price": 1269.75,
+      "price": 1269.0,
       "previous_close": 1254.0,
-      "change": 15.75,
-      "change_pct": 1.255980861244019,
+      "change": 15.0,
+      "change_pct": 1.1961722488038278,
       "market_time": 1797621599,
       "symbol": "ZS=F",
       "label": "Soybeans",
@@ -24,10 +24,10 @@
       "decimals": 2
     },
     "soymeal": {
-      "price": 341.3,
+      "price": 341.0,
       "previous_close": 343.0,
-      "change": -1.6999999999999886,
-      "change_pct": -0.4956268221574311,
+      "change": -2.0,
+      "change_pct": -0.5830903790087464,
       "market_time": 1797621595,
       "symbol": "ZM=F",
       "label": "Soybean Meal",
@@ -35,10 +35,10 @@
       "decimals": 1
     },
     "soyoil": {
-      "price": 59.01,
+      "price": 59.04,
       "previous_close": 55.49,
-      "change": 3.519999999999996,
-      "change_pct": 6.3434853126689426,
+      "change": 3.549999999999997,
+      "change_pct": 6.3975491079473725,
       "market_time": 1797621599,
       "symbol": "ZL=F",
       "label": "Soybean Oil",
@@ -46,10 +46,10 @@
       "decimals": 2
     },
     "wheat": {
-      "price": 551.75,
+      "price": 550.5,
       "previous_close": 528.75,
-      "change": 23.0,
-      "change_pct": 4.349881796690307,
+      "change": 21.75,
+      "change_pct": 4.113475177304964,
       "market_time": 1797621597,
       "symbol": "ZW=F",
       "label": "Wheat",
@@ -57,21 +57,21 @@
       "decimals": 2
     },
     "urea": {
-      "price": 396.5,
-      "previous_close": 397.0,
-      "change": -0.5,
-      "change_pct": -0.12594458438287154,
-      "market_time": 1797483600,
+      "price": 396.25,
+      "previous_close": 396.5,
+      "change": -0.25,
+      "change_pct": -0.06305170239596469,
+      "market_time": 1797570000,
       "symbol": "UFV=F",
       "label": "Urea (FOB US Gulf)",
       "unit": "$/ton",
       "decimals": 1
     },
     "crude": {
-      "price": 81.05,
+      "price": 80.69,
       "previous_close": 77.52,
-      "change": 3.530000000000001,
-      "change_pct": 4.553663570691436,
+      "change": 3.1700000000000017,
+      "change_pct": 4.089267285861715,
       "market_time": 1797631193,
       "symbol": "CL=F",
       "label": "WTI Crude",
@@ -79,10 +79,10 @@
       "decimals": 2
     },
     "diesel": {
-      "price": 3.3539,
+      "price": 3.3354,
       "previous_close": 3.1581,
-      "change": 0.19579999999999975,
-      "change_pct": 6.199930337861364,
+      "change": 0.1772999999999998,
+      "change_pct": 5.614135081219714,
       "market_time": 1797631198,
       "symbol": "HO=F",
       "label": "Diesel (ULSD)",
@@ -90,11 +90,11 @@
       "decimals": 3
     },
     "usdcad": {
-      "price": 1.4422,
+      "price": 1.4423,
       "previous_close": 1.438,
-      "change": 0.0041999999999999815,
-      "change_pct": 0.29207232267037425,
-      "market_time": 1797640761,
+      "change": 0.0042999999999999705,
+      "change_pct": 0.2990264255910967,
+      "market_time": 1797657618,
       "symbol": "CAD=X",
       "label": "USD/CAD",
       "unit": "CAD",
