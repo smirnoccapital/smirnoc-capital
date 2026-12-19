@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:29:51.731086+00:00",
+  "updated": "2026-12-19T22:27:47.863149+00:00",
   "quotes": {
     "corn": {
       "price": 441.25,
@@ -94,7 +94,7 @@
       "previous_close": 1.438,
       "change": 0.0042999999999999705,
       "change_pct": 0.2990264255910967,
-      "market_time": 1797689038,
+      "market_time": 1797717641,
       "symbol": "CAD=X",
       "label": "USD/CAD",
       "unit": "CAD",
