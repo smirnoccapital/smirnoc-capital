@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T01:58:56.417157+00:00",
+  "updated": "2026-12-25T08:39:41.147128+00:00",
   "quotes": {
     "corn": {
       "price": 445.75,
@@ -57,11 +57,11 @@
       "decimals": 2
     },
     "urea": {
-      "price": 395.75,
-      "previous_close": 396.5,
-      "change": -0.75,
-      "change_pct": -0.18915510718789408,
-      "market_time": 1798002000,
+      "price": 395.25,
+      "previous_close": 395.75,
+      "change": -0.5,
+      "change_pct": -0.12634238787113075,
+      "market_time": 1798122600,
       "symbol": "UFV=F",
       "label": "Urea (FOB US Gulf)",
       "unit": "$/ton",
@@ -90,11 +90,11 @@
       "decimals": 3
     },
     "usdcad": {
-      "price": 1.4335,
+      "price": 1.4341,
       "previous_close": 1.4422,
-      "change": -0.00869999999999993,
-      "change_pct": -0.6032450422964866,
-      "market_time": 1798163911,
+      "change": -0.008099999999999996,
+      "change_pct": -0.5616419359312159,
+      "market_time": 1798186460,
       "symbol": "CAD=X",
       "label": "USD/CAD",
       "unit": "CAD",
