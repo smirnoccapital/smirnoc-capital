@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-27T02:07:31.212299+00:00",
+  "updated": "2026-12-27T09:06:05.600764+00:00",
   "quotes": {
     "corn": {
-      "price": 445.75,
+      "price": 446.0,
       "previous_close": 448.75,
-      "change": -3.0,
-      "change_pct": -0.6685236768802229,
+      "change": -2.75,
+      "change_pct": -0.6128133704735376,
       "market_time": 1798135499,
       "symbol": "ZC=F",
       "label": "Corn",
@@ -13,10 +13,10 @@
       "decimals": 2
     },
     "soybeans": {
-      "price": 1276.5,
+      "price": 1276.0,
       "previous_close": 1295.25,
-      "change": -18.75,
-      "change_pct": -1.447596988998263,
+      "change": -19.25,
+      "change_pct": -1.48619957537155,
       "market_time": 1798135499,
       "symbol": "ZS=F",
       "label": "Soybeans",
@@ -24,10 +24,10 @@
       "decimals": 2
     },
     "soymeal": {
-      "price": 345.8,
+      "price": 346.2,
       "previous_close": 346.8,
-      "change": -1.0,
-      "change_pct": -0.28835063437139563,
+      "change": -0.6000000000000227,
+      "change_pct": -0.17301038062284393,
       "market_time": 1798135497,
       "symbol": "ZM=F",
       "label": "Soybean Meal",
@@ -35,10 +35,10 @@
       "decimals": 1
     },
     "soyoil": {
-      "price": 58.62,
+      "price": 58.6,
       "previous_close": 58.55,
-      "change": 0.07000000000000028,
-      "change_pct": 0.11955593509820714,
+      "change": 0.05000000000000426,
+      "change_pct": 0.08539709649872633,
       "market_time": 1798135496,
       "symbol": "ZL=F",
       "label": "Soybean Oil",
@@ -46,10 +46,10 @@
       "decimals": 2
     },
     "wheat": {
-      "price": 550.25,
+      "price": 549.75,
       "previous_close": 557.5,
-      "change": -7.25,
-      "change_pct": -1.3004484304932735,
+      "change": -7.75,
+      "change_pct": -1.390134529147982,
       "market_time": 1798135499,
       "symbol": "ZW=F",
       "label": "Wheat",
@@ -94,7 +94,7 @@
       "previous_close": 1.4422,
       "change": -0.008099999999999996,
       "change_pct": -0.5616419359312159,
-      "market_time": 1798262423,
+      "market_time": 1798348814,
       "symbol": "CAD=X",
       "label": "USD/CAD",
       "unit": "CAD",
